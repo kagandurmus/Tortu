@@ -2,6 +2,10 @@
 
 **Tortu — MCP Payment Guardrails for AI Agents**
 
+<p align="center">
+  <img src="./tortu-logo.png" alt="Tortu Logo" width="450" />
+</p>
+
 *Global FinTech Innovation Challenge 2026 — Fraud Prevention & AI in Finance*
 
 ---
