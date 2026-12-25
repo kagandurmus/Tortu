@@ -1,6 +1,6 @@
 # Tortu
 
-**A deterministic execution firewall for AI agents that interact with money.**
+**Tortu — MCP Payment Guardrails for AI Agents**
 
 *Global FinTech Innovation Challenge 2026 — Fraud Prevention & AI in Finance*
 
