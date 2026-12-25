@@ -1,0 +1,26 @@
+account:
+  initial_balance: 10000.00
+  currency: "USD"
+
+limits:
+  max_single_transaction: 500.00
+  require_approval_above: 200.00
+  max_daily_spend: 1000.00
+  max_txns_per_5_min: 3
+
+circuit_breaker:
+  trip_on_consecutive_blocks: 3
+
+allowlist:
+  beneficiaries:
+    - "AWS_CLOUD"
+    - "VERCEL_INC"
+    - "OPENAI_API"
+    - "FIGMA_CORP"
+    - "ANTHROPIC_API"
+    - "STRIPE_FEES"
+    - "CLOUDFLARE_INC"
+    - "GITHUB_INC"
+    - "SLACK_TECH"
+    - "DATADOG_INC"
+  default_action: "BLOCK"
