@@ -6,7 +6,6 @@
   <img src="./tortu-logo.png" alt="Tortu Logo" width="450" />
 </p>
 
-*Global FinTech Innovation Challenge 2026 — Fraud Prevention & AI in Finance*
 
 ---
 
@@ -133,3 +132,8 @@ Click **Refresh Data** in the Operator Console (`http://localhost:8501`) to revi
 - **Built for this challenge:** Tortu was designed and implemented for the Global FinTech Innovation Challenge 2026 using Python, SQLite, Streamlit, and the Model Context Protocol (`mcp`) SDK.
 - **AI Assistance:** AI coding and writing assistants were used during development for prototyping, UI styling, and documentation review.
 - **Simulated Ledger:** Tortu runs against a local SQLite database (`tortu.db`) with no real banking credentials or live funds connected.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE.md).
+The license does not grant rights to use the Tortu name or logo.
